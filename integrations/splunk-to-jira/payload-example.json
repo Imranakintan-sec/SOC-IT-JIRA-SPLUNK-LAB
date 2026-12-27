@@ -1,0 +1,23 @@
+{
+  "fields": {
+    "project": { "key": "SOC" },
+    "summary": "Splunk Alert: Repeated Failed SSH Logins on LIN-APP02",
+    "description": {
+      "type": "doc",
+      "version": 1,
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "text": "Simulated Splunk UF/webhook alert. Source IP: 198.51.100.42 | Host: LIN-APP02 | 24 failed logins in 5m."
+            }
+          ]
+        }
+      ]
+    },
+    "issuetype": { "name": "Task" },
+    "labels": ["splunk-ingested", "siem-alert"]
+  }
+}
