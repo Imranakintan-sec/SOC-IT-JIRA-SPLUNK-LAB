@@ -9,4 +9,4 @@ Demonstrates cross-role operational workflows across:
 - Escalation handoff on `SOC-1` (`screenshots/12-soc-escalation-handoff.png`)
 - Sanitized Splunk-to-Jira ingestion contract (`integrations/splunk-to-jira/`)
 - Postmortem on Windows DNS timeouts and edge WAF `400` responses (`docs/api-troubleshooting-postmortem.md`)
-- API troubleshooting screenshot: PowerShell 5.1 DNS workaround & HTTP `400` response (`screenshots/jira-splunk-powershell.png`)
+- API troubleshooting screenshot: PowerShell 5.1 DNS workaround & HTTP `400` response (`screenshots/13-api-troubleshooting.png`)
